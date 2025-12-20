@@ -1,70 +1,70 @@
 # Guangqiang Wu
 
 📍 Vancouver, BC, Canada  
-📞 Phone: __________  
-✉️ Email: __________  
+📞 Phone: Available upon request  
+✉️ Email: Available upon request  
 
 ---
 
 ## Professional Summary
-Reliable and motivated worker with experience in factory work, retail, gardening, and food service.  
-Adaptable, detail-oriented, and eager to learn new skills in a professional environment.
+Hard-working and dependable worker with long-term experience in manufacturing, retail, gardening, and food service. Strong work ethic, quick learner, and able to work independently or as part of a team in fast-paced environments.
 
 ---
 
 ## Work Experience
 
 ### Factory Worker
-**Manufacturing Company** | Vancouver, BC  
-*Year – Year*  
-- Operated basic machinery and tools  
-- Performed assembly and quality checks  
-- Followed safety procedures and production standards  
-
-### Sales Clerk / Retail Assistant
-**Home Appliances / Retail Store** | Vancouver, BC  
-*Year – Year*  
-- Assisted customers with product selection  
-- Handled cash and card transactions  
-- Maintained store cleanliness and inventory  
-
-### Gardening / Landscaping Worker
-**Landscaping Company** | Vancouver, BC  
-*Year – Year*  
-- Garden maintenance and cleanup  
-- Used hand tools and basic equipment  
-- Worked outdoors in a team environment  
+**Manufacturing / Mechanical Factory** | Vancouver, BC  
+**2016 – 2024**  
+- Operated machinery and production equipment  
+- Performed assembly, inspection, and basic quality control  
+- Followed safety rules and factory procedures  
+- Maintained a clean and organized work area  
 
 ### Restaurant Helper
 **Western Restaurant** | Vancouver, BC  
-*Year – Year*  
-- Food preparation assistance  
-- Cleaning and dishwashing  
-- Supported kitchen staff during busy hours  
+**2015 – 2016**  
+- Assisted with food preparation and kitchen tasks  
+- Dishwashing and cleaning duties  
+- Supported kitchen staff during peak hours  
+
+### Gardening / Landscaping Worker
+**Landscaping Company** | Vancouver, BC  
+**2010 – 2015**  
+- Garden maintenance, trimming, and cleanup  
+- Used hand tools and basic landscaping equipment  
+- Worked outdoors in different weather conditions  
+
+### Sales Clerk / Retail Assistant
+**Home Appliances Store** | Vancouver, BC  
+**2008 – 2009**  
+- Assisted customers with product inquiries  
+- Handled cash and card payments  
+- Stocked shelves and maintained store cleanliness  
 
 ---
 
 ## Education
 **High School Diploma**  
-Canada | *Graduated: 2010*
+Canada — **Graduated 2010**
 
 ---
 
 ## Skills
-- Teamwork and communication  
+- Factory and production work  
 - Basic machine operation  
 - Customer service  
-- Time management  
-- Physical stamina  
+- Teamwork and communication  
+- Time management and reliability  
 
 ---
 
 ## Languages
-- Cantonese (Native)
-- Mandarin (Fluent)
-- English (Working proficiency)
+- Cantonese — Native  
+- Mandarin — Fluent  
+- English — Working proficiency  
 
 ---
 
 ## Availability
-Available for full-time or part-time work.
+Available for full-time or part-time employment.
