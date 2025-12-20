@@ -1,3 +1,12 @@
+# Resume
+
+**Guangqiang Wu**  
+📍 Vancouver, BC, Canada  
+📞 Phone: Available upon request  
+✉️ Email: Available upon request  
+
+---
+
 ## Education
 **High School Diploma**  
 South Hill Education Centre, Vancouver, BC, Canada — **Graduated 2010**
