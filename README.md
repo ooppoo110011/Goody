@@ -1,36 +1,60 @@
-# A2A Python SDK
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mini Markup Page</title>
+  <style>
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial; margin:0; background:#0b1020; color:#e8ecff; }
+    header { padding: 32px 18px; background: rgba(255,255,255,0.06); border-bottom: 1px solid rgba(255,255,255,0.14); }
+    main { max-width: 900px; margin: 0 auto; padding: 18px; }
+    .card { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.14); border-radius: 14px; padding: 16px; margin: 12px 0; }
+    .pill { display:inline-block; padding: 6px 10px; border-radius: 999px; border:1px solid rgba(255,255,255,0.18); background: rgba(255,255,255,0.08); margin-right: 8px; }
+    a { color:#9ad1ff; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    button { cursor:pointer; padding: 10px 12px; border-radius: 12px; border:1px solid rgba(255,255,255,0.2);
+             background: rgba(255,255,255,0.08); color:#e8ecff; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>My Markup Mini Page</h1>
+    <p>A tiny site made with <b>HTML</b> + <b>CSS</b> (markup + styling).</p>
+    <span class="pill">Fast</span>
+    <span class="pill">Simple</span>
+    <span class="pill">Offline</span>
+  </header>
 
-[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
-[![PyPI version](https://img.shields.io/pypi/v/a2a-sdk)](https://pypi.org/project/a2a-sdk/)
-![PyPI - Python Version](https://img.shields.io/pypi/pyversions/a2a-sdk)
-[![PyPI - Downloads](https://img.shields.io/pypi/dw/a2a-sdk)](https://pypistats.org/packages/a2a-sdk)
-[![Python Unit Tests](https://github.com/a2aproject/a2a-python/actions/workflows/unit-tests.yml/badge.svg)](https://github.com/a2aproject/a2a-python/actions/workflows/unit-tests.yml)
-[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/a2aproject/a2a-python)
+  <main>
+    <section class="card">
+      <h2>About</h2>
+      <p>
+        This page is pure markup (HTML) with a little CSS. You can edit any text and reload.
+      </p>
+    </section>
 
-<!-- markdownlint-disable no-inline-html -->
+    <section class="card">
+      <h2>Checklist</h2>
+      <ul>
+        <li>✅ Use headings, paragraphs, lists</li>
+        <li>✅ Add links</li>
+        <li>✅ Add a button</li>
+      </ul>
+      <p><a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">Learn HTML (MDN)</a></p>
+      <button onclick="alert('Markup is working ✅')">Click me</button>
+    </section>
 
-<div align="center">
-   <img src="https://raw.githubusercontent.com/a2aproject/A2A/refs/heads/main/docs/assets/a2a-logo-black.svg" width="256" alt="A2A Logo"/>
-   <h3>
-      A Python library for running agentic applications as A2A Servers, following the <a href="https://a2a-protocol.org">Agent2Agent (A2A) Protocol</a>.
-   </h3>
-</div>
-
-<!-- markdownlint-enable no-inline-html -->
-
----
-
-## ✨ Features
-
-- **A2A Protocol Compliant:** Build agentic applications that adhere to the Agent2Agent (A2A) Protocol.
-- **Extensible:** Easily add support for different communication protocols and database backends.
-- **Asynchronous:** Built on modern async Python for high performance.
-- **Optional Integrations:** Includes optional support for:
-  - HTTP servers ([FastAPI](https://fastapi.tiangolo.com/), [Starlette](https://www.starlette.io/))
-  - [gRPC](https://grpc.io/)
-  - [OpenTelemetry](https://opentelemetry.io/) for tracing
-  - SQL databases ([PostgreSQL](https://www.postgresql.org/), [MySQL](https://www.mysql.com/), [SQLite](https://sqlite.org/))
-
----
-
-## 🚀 Getting St
+    <section class="card">
+      <h2>Simple Form</h2>
+      <form onsubmit="event.preventDefault(); alert('Submitted!');">
+        <label>
+          Your name:
+          <input style="margin-left:8px; padding:8px; border-radius:10px; border:1px solid rgba(255,255,255,0.18); background:rgba(255,255,255,0.06); color:#e8ecff;"
+                 placeholder="Type here" />
+        </label>
+        <button style="margin-left:10px;">Submit</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
