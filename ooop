@@ -1,10 +1,29 @@
-# A2A Python SDK
+/*
+ * Language（语言）: C (C11)
+ * Runtime / Effect（运行效果）:
+ * - Compile（编译）: gcc -std=c11 -O2 brian_cox.c -o brian_cox
+ * - Run（运行）:     ./brian_cox
+ * - Output（输出）:  在终端显示 “Brian Cox” 可能指的两位知名人物（含中英解释）
+ */
 
-[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
-[![PyPI version](https://img.shields.io/pypi/v/a2a-sdk)](https://pypi.org/project/a2a-sdk/)
-![PyPI - Python Version](https://img.shields.io/pypi/pyversions/a2a-sdk)
-[![PyPI - Downloads](https://img.shields.io/pypi/dw/a2a-sdk)](https://pypistats.org/packages/a2a-sdk)
-[![Python Unit Tests](https://github.com/a2aproject/a2a-python/actions/workflows/unit-tests.yml/badge.svg)](https://github.com/a2aproject/a2a-python/actions/workflows/unit-tests.yml)
-[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/a2aproject/a2a-python)
+#include <stdio.h>
 
-<!-- markdownlint-disable no-inline-html -->
+int main(void) {
+
+    printf("=== Brian Cox (Possible meanings) ===\n\n");
+
+    /* Brian Cox #1 */
+    printf("1) Brian Cox (physicist)（布莱恩·考克斯：物理学家）\n");
+    printf("   - British physicist & science communicator（英国物理学家/科普主持人）\n");
+    printf("   - Known for popular science TV shows（因科普电视节目出名）\n\n");
+
+    /* Brian Cox #2 */
+    printf("2) Brian Cox (actor)（布莱恩·考克斯：演员）\n");
+    printf("   - Scottish actor（苏格兰演员）\n");
+    printf("   - Known for film/TV roles（因影视作品角色出名）\n\n");
+
+    printf("Tip（提示）: If you tell me the context (movie / physics / quote / video),\n");
+    printf("I can focus on the right one.（你告诉我是在电影还是物理语境里，我就能只讲对应那位。）\n");
+
+    return 0;
+}
