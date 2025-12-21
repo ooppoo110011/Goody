@@ -53,6 +53,8 @@ South Hill Education Centre, Vancouver, BC, Canada — **Graduated 2010**
 - Customer service  
 - Teamwork and communication  
 - Time management and reliability  
+- experience in CAD, Solidworks, MasterCam
+
 
 ---
 
